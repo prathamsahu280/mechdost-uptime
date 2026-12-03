@@ -1,3 +1,4 @@
+# schedule registered 2026-12-03
 # Outage watchdog (founder 2026-12-02; runbook: docs/runbooks/monitoring.md in the main MechDost repository "Outage watchdog"). Runs OUTSIDE our
 # server: every 5 minutes it opens the website, a Hindi page, the shop list and the API health check; after 2 failed
 # rounds in a row it sends WhatsApp + email straight to Meta and Resend from the runner (repository secrets), repeats
